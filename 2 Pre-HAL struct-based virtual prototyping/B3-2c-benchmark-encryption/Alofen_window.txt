@@ -1,0 +1,7 @@
+Benchmark Windows — nhanh hơn Linux server:
+
+MatMul 64x64: 3.21 GFLOPS (vs 2.53 trên Linux)
+Conv2D: đều đạt ~2.0 GFLOPS (gấp đôi Linux)
+MobileNetV2: 139ms optimized (7.2 inferences/sec)
+MiniCNN: 56,841 inferences/sec
+Optimizer speedup: 1.13x (fuse 35 Clip nodes)
